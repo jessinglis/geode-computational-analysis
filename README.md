@@ -2,6 +2,11 @@
 
 A personal learning project where I analyse behavioural data from the GEODE perceptual decision making task
 
+It is a set of Python scripts that reproduce key figures from Chakravarty et al. (2026)
+
+I built these scripts in November 2026 with the purpose of consolidating what I learned during the SURFiN computational neuroscience bootcamp on my research placement at the Pagan Lab, University of Edinburgh.
+
+
 ## What is GEODE?
 
 GEODE (Gathering Evidence to Optimize Decisions) is an online video game designed to measure perceptual integration. Participants see brief light flashes on the left and right sides of the screen, across 10 time bins per trial, and judge which side had more flashes. They learn from feedback over 200 trials (Chakravarty et al., 2026)
